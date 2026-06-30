@@ -37,12 +37,7 @@ Landing page desenvolvida para apresentar os principais pontos turísticos de **
 Clone o repositório:
 
 ```bash
-git clone https://github.com/isabellesouzaz/local-turistico
-```
-
-Entre na pasta do projeto:
-
-```bash
+git clone https://github.com/isabellesouzasv/local-turistico
 cd local-turistico
 ```
 
